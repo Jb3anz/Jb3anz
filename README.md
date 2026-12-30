@@ -16,10 +16,10 @@
 ## Top projects
 
 <p align="center">
-  <a href="https://github.com/Jb3anz/hue"><img width="49%" src="assets/hue.svg" alt="hue: offline AI assistant" /></a>
-  <a href="https://github.com/Jb3anz/wsl2-rtl8812au-monitor-mode"><img width="49%" src="assets/wsl2.svg" alt="WSL2 monitor mode" /></a>
-  <a href="https://github.com/Jb3anz/file-verifier"><img width="49%" src="assets/file-verifier.svg" alt="file-verifier" /></a>
-  <a href="https://github.com/Jb3anz/cpp-assessor"><img width="49%" src="assets/cpp-assessor.svg" alt="cpp-assessor" /></a>
+<a href="https://github.com/Jb3anz/hue"><img width="49%" src="profile/assets/hue.svg" alt="hue: offline AI assistant" /></a>
+<a href="https://github.com/Jb3anz/wsl2-rtl8812au-monitor-mode"><img width="49%" src="profile/assets/wsl2.svg" alt="WSL2 monitor mode" /></a>
+<a href="https://github.com/Jb3anz/file-verifier"><img width="49%" src="profile/assets/file-verifier.svg" alt="file-verifier" /></a>
+<a href="https://github.com/Jb3anz/cpp-assessor"><img width="49%" src="profile/assets/cpp-assessor.svg" alt="cpp-assessor" /></a>
 </p>
 
 ## Tools
