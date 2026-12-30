@@ -1,14 +1,14 @@
 <div align="center">
 
 <!-- Animated terminal typing header -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=1400&color=38BDF8&center=true&vCenter=true&width=780&height=52&lines=Si+recognitione+eges%2C+adhuc+cum+multitudine+negoti%C4%81ris.;Computer+Engineering+Student;Cybersecurity+%E2%80%A2+CAD+%E2%80%A2+Software+Development" alt="Typing Header" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3200&pause=1400&color=38BDF8&center=true&vCenter=true&width=820&height=52&lines=Si+recognitione+eges%2C+adhuc+cum+multitudine+negoti%C4%81ris.;Computer+Engineering+Student;Cybersecurity+%E2%80%A2+CAD+%E2%80%A2+Software+Development" alt="Typing Header" />
 
 <br/>
 
 <!-- Live counter badges: profile views, stars, repos, followers -->
 <img src="https://komarev.com/ghpvc/?username=Jb3anz&label=PROFILE+VIEWS&color=38BDF8&style=for-the-badge" alt="Profile Views" />
 <img src="https://img.shields.io/github/stars/Jb3anz?affiliations=OWNER&style=for-the-badge&label=STARS&color=F59E0B&labelColor=0D1117" alt="Total Stars" />
-<img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/Jb3anz&query=$.public_repos&label=REPOS&style=for-the-badge&color=22C55E&labelColor=0D1117" alt="Public Repos" />
+<img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/Jb3anz&query=$.public_repos&label=PUBLIC+REPOS&style=for-the-badge&color=22C55E&labelColor=0D1117" alt="Public Repos" />
 <img src="https://img.shields.io/github/followers/Jb3anz?style=for-the-badge&label=FOLLOWERS&color=A855F7&labelColor=0D1117" alt="Followers" />
 
 </div>
@@ -23,9 +23,10 @@
   "Si recognitione eges, adhuc cum multitudine negotiāris."
 
 > focus --current
-  [01] Cybersecurity      :: offensive/defensive fundamentals & systems hardening
-  [02] CAD Engineering    :: mechanical design, prototyping & 3D modeling
-  [03] Software Dev       :: offline-first tools, automation & local AI
+  [01] Cybersecurity      :: security labs, wireless/WSL kernels, telemetry & verification
+  [02] Low-Level & HPC    :: AMD ROCm, Intel 8086 emulation & offline C++ tooling
+  [03] CAD & 3D           :: mechanical design, WebGL experiments & prototyping
+  [04] Local-First AI     :: offline assistants, voice synthesis & desktop automation
 ```
 
 ---
@@ -35,24 +36,50 @@
 <div align="center">
 
 ![Python](https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=38BDF8)
-![C](https://img.shields.io/badge/C-0D1117?style=flat-square&logo=c&logoColor=A8B9CC)
 ![C++](https://img.shields.io/badge/C++-0D1117?style=flat-square&logo=cplusplus&logoColor=00599C)
+![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![Shell](https://img.shields.io/badge/Shell-0D1117?style=flat-square&logo=gnubash&logoColor=4EAA25)
 ![PowerShell](https://img.shields.io/badge/PowerShell-0D1117?style=flat-square&logo=powershell&logoColor=5391FE)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0D1117?style=flat-square&logo=fastapi&logoColor=009688)
+![PyTorch](https://img.shields.io/badge/PyTorch-0D1117?style=flat-square&logo=pytorch&logoColor=EE4C2C)
 ![Linux](https://img.shields.io/badge/Linux-0D1117?style=flat-square&logo=linux&logoColor=FCC624)
-![Git](https://img.shields.io/badge/Git-0D1117?style=flat-square&logo=git&logoColor=F05032)
 ![Playwright](https://img.shields.io/badge/Playwright-0D1117?style=flat-square&logo=playwright&logoColor=2EAD33)
+![Git](https://img.shields.io/badge/Git-0D1117?style=flat-square&logo=git&logoColor=F05032)
 ![Blender](https://img.shields.io/badge/Blender-0D1117?style=flat-square&logo=blender&logoColor=F5792A)
 
 </div>
 
 ---
 
-### `// FEATURED BUILDS`
+### `// SELECTED PUBLIC BUILDS`
 
-| Project | Description | Stack |
+#### 🤖 Local AI & Automation
+| Project | What it does | Tech |
 |---|---|---|
-| **[H.U.E.](https://github.com/Jb3anz/HUE)** | Offline-first local Windows AI desktop assistant with voice cloning, STT, UI Automation, Playwright control & Jinja2 HUD. | `Python` `CUDA` `FastAPI` `Ollama` `llama.cpp` |
+| **[hue](https://github.com/Jb3anz/hue)** | Offline-first Windows AI assistant with local LLMs (Ollama / `llama.cpp`), Chatterbox TTS, `faster-whisper`, UI Automation, Playwright & Jinja2 HUD. | `Python` `CUDA` `FastAPI` |
+| **[praestoManus](https://github.com/Jb3anz/praestoManus)** | Local-LLM SkyDive-inspired assistant with built-in TTS and screen capture. | `Python` |
+| **[memoriaCortex](https://github.com/Jb3anz/memoriaCortex)** | Idea management and reminder application. | `Python` |
+
+#### 🛡️ Cybersecurity, Systems & Writeups
+| Project | What it does | Tech |
+|---|---|---|
+| **[wsl2-rtl8812au-monitor-mode](https://github.com/Jb3anz/wsl2-rtl8812au-monitor-mode)** | Writeup on compiling a stock WSL2 kernel with monitor-mode support for `AWUS036ACH` adapters. | `WSL2` `Kernel` `Wi-Fi` |
+| **[file-verifier](https://github.com/Jb3anz/file-verifier)** | File-type verification, archive scanning, hashing & optional VirusTotal checks. | `Python` `Security` |
+| **[edgepulse](https://github.com/Jb3anz/edgepulse)** | Lightweight, fault-tolerant system telemetry agent. | `Python` `psutil` |
+| **[Android-Security-Lab-guide](https://github.com/Jb3anz/Android-Security-Lab-guide)** | Guide to setting up a rooted Android security lab. | `Android` `Security` |
+| **[ssh-hardening-guide](https://github.com/Jb3anz/ssh-hardening-guide)** | Beginner guide to securing a Linux VPS with SSH keys and firewalls. | `Shell` `Linux` |
+| **[investigator-toolboard](https://github.com/Jb3anz/investigator-toolboard)** | 100% offline browser-based OSINT investigation board (media pinning, links & presentations). | `JavaScript` `OSINT` |
+
+#### ⚙️ HPC, Low-Level, Web3 & Games
+| Project | What it does | Tech |
+|---|---|---|
+| **[amd-rocm-exploration](https://github.com/Jb3anz/amd-rocm-exploration)** | HPC, GPU acceleration & deep learning primitives with AMD ROCm on Instinct MI300X. | `C++` `ROCm` `PyTorch` |
+| **[yjdoc2-8086-desktop](https://github.com/Jb3anz/yjdoc2-8086-desktop)** | Desktop port of the YJDoc2 Intel 8086 emulator. | `JavaScript` `8086` |
+| **[ArcChime](https://github.com/Jb3anz/ArcChime)** | Open-source, self-hostable signed webhook payment event layer for USDC on Arc. | `Python` `Web3` |
+| **[cpp-assessor](https://github.com/Jb3anz/cpp-assessor)** | Offline C++ test runner — like a local LeetCode judge. | `C++` |
+| **[chainsaw_game](https://github.com/Jb3anz/chainsaw_game)** | 3D WebGL game in progress. | `JavaScript` `WebGL` |
+| **[VeloKeys](https://github.com/Jb3anz/VeloKeys)** | Typing speed game built for beginners and pros alike. | `JavaScript` |
+| **[readMD](https://github.com/Jb3anz/readMD)** | Drag-and-drop GUI README builder for quick repos & patch notes. | `JavaScript` |
 
 ---
 
