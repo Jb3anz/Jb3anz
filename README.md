@@ -6,10 +6,10 @@
 <br/>
 
 <!-- Live counter badges: profile views, stars, repos, followers -->
-<img src="https://komarev.com/ghpvc/?username=YOUR-USERNAME&label=PROFILE+VIEWS&color=38BDF8&style=for-the-badge" alt="Profile Views" />
-<img src="https://img.shields.io/github/stars/YOUR-USERNAME?affiliations=OWNER&style=for-the-badge&label=STARS&color=F59E0B&labelColor=0D1117" alt="Total Stars" />
-<img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/YOUR-USERNAME&query=$.public_repos&label=REPOS&style=for-the-badge&color=22C55E&labelColor=0D1117" alt="Public Repos" />
-<img src="https://img.shields.io/github/followers/YOUR-USERNAME?style=for-the-badge&label=FOLLOWERS&color=A855F7&labelColor=0D1117" alt="Followers" />
+<img src="https://komarev.com/ghpvc/?username=Jb3anz&label=PROFILE+VIEWS&color=38BDF8&style=for-the-badge" alt="Profile Views" />
+<img src="https://img.shields.io/github/stars/Jb3anz?affiliations=OWNER&style=for-the-badge&label=STARS&color=F59E0B&labelColor=0D1117" alt="Total Stars" />
+<img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/Jb3anz&query=$.public_repos&label=REPOS&style=for-the-badge&color=22C55E&labelColor=0D1117" alt="Public Repos" />
+<img src="https://img.shields.io/github/followers/Jb3anz?style=for-the-badge&label=FOLLOWERS&color=A855F7&labelColor=0D1117" alt="Followers" />
 
 </div>
 
@@ -17,7 +17,7 @@
 
 ```text
 > whoami
-  Computer Engineering Student
+  Jb3anz — Computer Engineering Student
 
 > motto
   "Si recognitione eges, adhuc cum multitudine negotiāris."
@@ -48,11 +48,11 @@
 
 ---
 
-### `// FEATURED BUILD`
+### `// FEATURED BUILDS`
 
 | Project | Description | Stack |
 |---|---|---|
-| **[H.U.E.](https://github.com/YOUR-USERNAME/HUE)** | Offline-first local Windows AI desktop assistant with voice cloning, STT, UI Automation, Playwright control & Jinja2 HUD. | `Python` `CUDA` `FastAPI` `Ollama` `llama.cpp` |
+| **[H.U.E.](https://github.com/Jb3anz/HUE)** | Offline-first local Windows AI desktop assistant with voice cloning, STT, UI Automation, Playwright control & Jinja2 HUD. | `Python` `CUDA` `FastAPI` `Ollama` `llama.cpp` |
 
 ---
 
@@ -60,7 +60,7 @@
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR-USERNAME&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6&margin-w=10" alt="GitHub Trophies" />
+<img src="https://github-profile-trophy.vercel.app/?username=Jb3anz&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6&margin-w=10" alt="GitHub Trophies" />
 
 </div>
 
@@ -70,16 +70,16 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-USERNAME&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9" alt="Top Languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Jb3anz&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9" alt="GitHub Stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jb3anz&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9" alt="Top Languages" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=YOUR-USERNAME&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=F59E0B&currStreakLabel=38BDF8" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com?user=Jb3anz&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=F59E0B&currStreakLabel=38BDF8" alt="GitHub Streak" />
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR-USERNAME&bg_color=0D1117&color=38BDF8&line=38BDF8&point=22C55E&area=true&hide_border=true" alt="Contribution Graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Jb3anz&bg_color=0D1117&color=38BDF8&line=38BDF8&point=22C55E&area=true&hide_border=true" alt="Contribution Graph" />
 
 </div>
 
